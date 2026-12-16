@@ -1,0 +1,1 @@
+1. Diferenciar guardianes y biomas. 2. Implementar navegación, aliados, puzles y misiones. 3. Ampliar personalización, narrativa, accesibilidad y modos finales. 4. Verificar la campaña completa y perfilar rendimiento.

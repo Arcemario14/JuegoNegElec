@@ -1,0 +1,1 @@
+Node 24.22.3 y npm 11.19.1. npm test verifica conectividad, tamaño mínimo y determinismo en 41 niveles por 100 semillas. Tras npm run build, ejecutar python -m http.server 8123 -d dist y en otra terminal python smoke.py con Playwright y Chromium en /usr/bin/chromium. Prueba de inicio, entradas, inventario, pausa y continuación. No se ha recorrido la campaña completa.

@@ -1,0 +1,1 @@
+El guardado local puede perderse al cambiar de ruta o borrar datos del navegador. La cámara carece de detección de obstáculos. La dificultad y la economía requieren pruebas completas. El modo infinito conserva el tamaño máximo del mapa.

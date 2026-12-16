@@ -1,0 +1,9 @@
+Versión 0.1 jugable. Hay 40 niveles generados, cuatro paletas y guardianes, encuentro 41, cuatro desenlaces de texto, modo infinito, tienda, atributos, combate, trampas, mapa y guardado al entrar.
+El compañero luminoso solo sigue al héroe. Los ataques a distancia son instantáneos. Faltan los sistemas avanzados del documento original, incluidos misiones, reputación, puzles, cinemáticas, arte realista y otros modos posteriores a la campaña.
+0.2 · Las trampas rojas se activan durante 3 segundos y se retraen durante 3 segundos. Las placas grises son seguras. El contador se detiene en pausa.
+0.3 · Portada 3D, armaduras, armas de vóxeles, partículas, cristales y paletas por reino, púas animadas y nuevos indicadores. Se conservan los ciclos de tres segundos.
+0.4 · Nuevos monumentos, vegetación, lava y hielo. Cuatro guardianes de dos fases y dios caído de tres fases. Práctica, controles táctiles y teclado configurable.
+0.5 · Cofres 3D en los laberintos de campaña. Al abrirlos se desbloquea un arma nueva que queda guardada y se puede seleccionar con las teclas 1–5; los cofres repetidos dan oro.
+0.6 · La campaña usa tres cámaras de combate conectadas. Las puertas se abren al despejar cada cámara y los cofres esperan a que derrotes a sus guardianes; la generación distribuye enemigos y botín por sala.
+0.7 · Doce armas con ataques diferenciados y proyectiles; cofres interactivos que muestran su botín y permiten equipar o sustituir espacios. Tiendas por sala con armas, pociones y curación. Se añadieron brutos, tiradores, magos, oleadas más numerosas, un guardián final por cámara y el Pulso del Umbral del héroe con 15 segundos de recarga.
+Pendiente de medir rendimiento en teléfonos físicos y equilibrar una campaña completa. Los rivales usan una base articulada común con accesorios y ataques específicos.

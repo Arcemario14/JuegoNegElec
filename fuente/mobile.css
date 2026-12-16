@@ -1,0 +1,227 @@
+#touch {
+  display: none;
+}
+dialog {
+  max-height: 88dvh;
+  max-width: 94vw;
+  box-sizing: border-box;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.bindings {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  max-height: 35dvh;
+  overflow: auto;
+  margin-bottom: 10px;
+}
+.bindings button {
+  padding: 6px;
+  margin: 3px;
+  font-size: 13px;
+  background: #202732;
+  color: #fff;
+}
+@media (pointer: coarse), (max-width: 760px) {
+  body {
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  body:not(:has(dialog[open])) #touch {
+    display: block;
+  }
+  #touch,
+  #touch * {
+    touch-action: none;
+    -webkit-touch-callout: none;
+  }
+  #touch button {
+    font: 600 12px system-ui;
+    padding: 0;
+    margin: 0;
+    color: white;
+    background: #11162dde;
+    border: 1px solid #dcbd85;
+    border-radius: 15px;
+    height: 46px;
+    min-width: 43px;
+  }
+  #touch button:active,
+  #moves button:last-child {
+    background: #f8be69;
+    color: #231735;
+  }
+  #pad,
+  #tools,
+  #moves {
+    position: fixed;
+    display: grid;
+    gap: 5px;
+    bottom: max(14px, env(safe-area-inset-bottom));
+  }
+  #pad {
+    left: max(16px, env(safe-area-inset-left));
+    width: clamp(100px, 28vw, 132px);
+    aspect-ratio: 1;
+    border: 2px solid #bbeaffaa;
+    border-radius: 50%;
+    background: #0a193688;
+    place-items: center;
+  }
+  #pad div {
+    width: 38%;
+    height: 38%;
+    background: #a3edffe0;
+    border-radius: 50%;
+  }
+  #tools {
+    top: 9px;
+    bottom: auto;
+    left: 50%;
+    transform: translateX(-50%);
+    grid-template-columns: repeat(4, 48px);
+  }
+  #moves {
+    right: max(12px, env(safe-area-inset-right));
+    grid-template-columns: repeat(3, 56px);
+  }
+  #map {
+    top: 8px;
+    right: 8px;
+    width: 80px;
+    padding: 3px;
+  }
+  #arsenal {
+    top: auto;
+    bottom: max(10px, env(safe-area-inset-bottom));
+    padding: 4px;
+  }
+  #arsenal > small {
+    margin-bottom: 2px;
+    font-size: 8px;
+  }
+  #arsenal-slots {
+    gap: 3px;
+  }
+  .weapon-card {
+    width: clamp(48px, 12vw, 58px);
+    height: 55px;
+    padding: 3px 2px;
+  }
+  .weapon-card .weapon-icon {
+    font-size: 18px;
+    line-height: 19px;
+  }
+  .weapon-card .weapon-icon svg {
+    width: 25px;
+    height: 25px;
+  }
+  .weapon-card .weapon-name {
+    font-size: 8px;
+  }
+  #hud {
+    top: 8px;
+    left: 8px;
+    width: 151px;
+    font-size: 10px;
+    padding: 6px;
+    line-height: 1.35;
+    pointer-events: none;
+  }
+  #hud i {
+    margin: 4px 0;
+  }
+  #guide {
+    bottom: auto;
+    top: 60px;
+    max-width: 45vw;
+    white-space: normal;
+    text-align: center;
+    font-size: 11px;
+    padding: 5px 9px;
+    pointer-events: none;
+  }
+  dialog {
+    padding: 14px;
+    font-size: 13px;
+  }
+  dialog h1 {
+    font-size: 24px;
+    margin: 4px;
+  }
+  dialog p {
+    margin: 6px;
+  }
+  .cover dialog {
+    max-height: 96dvh;
+    left: 4%;
+    width: 52%;
+  }
+  .cover button {
+    padding: 8px;
+    margin: 5px 0;
+  }
+  .cover p {
+    font-size: 12px;
+    margin: 6px;
+  }
+  .cover small {
+    letter-spacing: 0;
+  }
+  @media (orientation: portrait) {
+    #arsenal {
+      top: 50%;
+      bottom: auto;
+      right: 8px;
+      left: auto;
+      transform: translateY(-50%);
+      padding: 3px;
+    }
+    #arsenal > small {
+      display: none;
+    }
+    #arsenal-slots {
+      flex-direction: column;
+    }
+    .weapon-card {
+      width: 58px;
+      height: 45px;
+    }
+    #arsenal-extra {
+      max-width: 58px;
+      font-size: 8px;
+    }
+    #tools {
+      top: 110px;
+      left: auto;
+      right: 6px;
+      transform: none;
+      grid-template-columns: repeat(2, 45px);
+    }
+    #guide {
+      top: auto;
+      bottom: 165px;
+      max-width: 95vw;
+      width: max-content;
+    }
+    .cover dialog {
+      width: 100%;
+      max-width: 100%;
+      top: auto;
+      bottom: 0;
+      left: 0;
+      text-align: center;
+      background: linear-gradient(transparent, #090920 28%);
+      padding: 28px 8px 12px;
+    }
+    .cover button {
+      margin: 6px auto;
+    }
+    .cover h1 {
+      font-size: 11vw;
+    }
+    .cover dialog::backdrop {
+      background: none;
+    }
+  }
+}

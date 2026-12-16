@@ -1,0 +1,1 @@
+maze.js genera el grafo mediante búsqueda en profundidad y ordena celdas por distancia. world.js construye la escena Three.js con bloques instanciados. main.js gestiona Rapier, entradas, combate, interfaz y persistencia. Vite integra código, física y audio en un HTML.
